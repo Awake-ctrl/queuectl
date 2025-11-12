@@ -1,0 +1,27 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "QueueCTL is a CLI-based background job queue built with Node.js and SQLite.",
+  "main": "queuectl.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Awake-ctrl/queuectl.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Awake-ctrl/queuectl/issues"
+  },
+  "homepage": "https://github.com/Awake-ctrl/queuectl#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "uuid": "^13.0.0"
+  }
+}
